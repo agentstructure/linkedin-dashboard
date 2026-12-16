@@ -1,17 +1,36 @@
 name,product,url,title,company,last_date,last_event,event_count
+multiple,gov,,,,2026-12-16,skipped,2
+Toni Gemayel,pps,https://www.linkedin.com/in/tonigemayel/,,,2026-12-16,skipped,1
+Tiara I.,gov,https://www.linkedin.com/in/tiara-i-8b154658/,,Koniag Government Services,2026-12-16,blank_connect_sent,1
+Thomas DuBois,gov,https://www.linkedin.com/in/thomas-dubois-81820a17/,,Maximus Federal,2026-12-16,accepted,3
+"Tanmay Sheth, CFA",pps,https://www.linkedin.com/in/tanmay-sheth-cfa-18a15943/,,Webull Financial,2026-12-16,blank_connect_sent,1
+Steven Samnick,gov,https://www.linkedin.com/in/steven-samnick-20702013/,,Northrop Grumman,2026-12-16,blank_connect_sent,1
+Olivia Hilton,op,https://www.linkedin.com/in/olivianhilton/,,American Bankers Association,2026-12-16,blank_connect_sent,1
+"Michael Lesser, CFA",sec,https://www.linkedin.com/in/lessermichael/,,Roth Capital Partners,2026-12-16,blank_connect_sent,1
+Matt Reiner,gov,https://www.linkedin.com/in/mattreiner/,,"i3, LLC",2026-12-16,blank_connect_sent,1
+Mark Powell,cath,https://www.linkedin.com/in/mark-powell-b64a5b70,Director of Religious Education in Catholic Education Western Australia,,2026-12-16,dm_sent,3
+Mark Mitchell,op,https://www.linkedin.com/in/markrobertmitchell,Founder & Head Pollster,The Honest Poll,2026-12-16,dm_sent,4
+Mari Kitamura,op,https://www.linkedin.com/in/marikitamura/,,,2026-12-16,dm_sent,3
+Leonardo Gomez,pps,https://www.linkedin.com/in/lgomezintel/,"Senior Risk Analyst, U.S.-China Policy / Strategic Intelligence",,2026-12-16,dm_sent,3
+Lauren Thomas,gov,,,,2026-12-16,dm_sent,2
+Joshua Salinas,cath,https://www.linkedin.com/in/josh-salinas/,,Catholic Diocese of Dallas,2026-12-16,blank_connect_sent,1
+John Beaman,rr,https://www.linkedin.com/in/coachjohn/,,Sound Advice Careers,2026-12-16,blank_connect_sent,1
+"Gwen Silverstein, PHR, ICF",rr,https://www.linkedin.com/in/gwensilverstein/,,,2026-12-16,skipped,1
+Gene Garcia,cath,https://www.linkedin.com/in/gene-garcia-5078559/,,,2026-12-16,dm_sent,3
+"Daniel Zurakov, CFA",pps,https://www.linkedin.com/in/danielzurakov/,,Sportradar,2026-12-16,blank_connect_sent,1
+Dane Dungee,gov,https://www.linkedin.com/in/danedungee,,,2026-12-16,dm_sent,3
+Craig Wilson,gov,https://www.linkedin.com/in/craig-wilson-004319a3,,,2026-12-16,dm_sent,3
+"Brigid Dines, CP APMP",gov,https://www.linkedin.com/in/brigid-dines-cp-apmp-520a476a/,,,2026-12-16,skipped,1
+Becky Swanson,gov,https://www.linkedin.com/in/becky-swanson-5169b411/,,IBSS,2026-12-16,blank_connect_sent,1
+Ashley Kirzinger,op,https://www.linkedin.com/in/ashley-kirzinger-137a2435/,,Pew Research Center,2026-12-16,blank_connect_sent,1
+Ankit Jain,sec,https://www.linkedin.com/in/jainankit1/,,,2026-12-16,blank_connect_sent,1
 Various SEC-reporting accountants/insurance filing analysts (SEC filings analyst search),sec,,,,2026-12-15,skipped,1
-Thomas DuBois,gov,https://www.linkedin.com/in/thomas-dubois-81820a17/,,Maximus Federal,2026-12-15,blank_connect_sent,1
 Shanna Obelenus,gov,https://www.linkedin.com/in/shanna-obelenus-7a611b14,Senior Federal Proposal Manager at Accenture Federal Services,,2026-12-15,accepted,3
 Sarah Bowie,op,https://www.linkedin.com/in/sarahebowie/,,YouGov,2026-12-15,blank_connect_sent,1
 Nico Isern,sec,https://www.linkedin.com/in/nico-isern-7956b8161,Vice President - Equity Capital Markets / Special Situations,,2026-12-15,accepted,3
 Nancy Anderson,gov,https://www.linkedin.com/in/nancy-anderson-6a705a12/,,ASRC Federal,2026-12-15,blank_connect_sent,1
 "Max Wang, CFA",sec,https://www.linkedin.com/in/maxrevision/,Investment Analyst (Event Driven),Trium Capital,2026-12-15,accepted,3
 Mathew Stange,op,https://www.linkedin.com/in/mathewstange/,Research Strategy & Methods Leader,(not captured),2026-12-15,accepted,3
-Mark Powell,cath,https://www.linkedin.com/in/mark-powell-b64a5b70,Director of Religious Education in Catholic Education Western Australia,,2026-12-15,accepted,2
-Mark Mitchell,op,https://www.linkedin.com/in/markrobertmitchell,Founder & Head Pollster,The Honest Poll,2026-12-15,accepted,3
-Mari Kitamura,op,https://www.linkedin.com/in/marikitamura/,,,2026-12-15,accepted,2
-Leonardo Gomez,pps,https://www.linkedin.com/in/lgomezintel/,"Senior Risk Analyst, U.S.-China Policy / Strategic Intelligence",,2026-12-15,accepted,2
-Lauren Thomas,gov,,,,2026-12-15,accepted,1
 Kris Plantrich,rr,https://www.linkedin.com/in/krisplantrich/,,Talent Curve,2026-12-15,blank_connect_sent,1
 Keaton Inglis,pps,https://www.linkedin.com/in/keatoninglis/,Growth @ Kalshi,,2026-12-15,accepted,3
 "Justin Silverman, CPA",sec,https://www.linkedin.com/in/justin-silverman-cpa-03954a114/,Financial Reporting,Coinbase,2026-12-15,accepted,3
@@ -24,13 +43,10 @@ Jenny Marlar,op,https://www.linkedin.com/in/jenny-marlar-a286657/,,Gallup,2026-1
 "Jason Trost (UK), Emile Servan-Schreiber (FR), Gleb Dzhus (IE), Mila W. (HK)",pps,,,,2026-12-15,skipped,1
 Jack Sampey,pps,https://www.linkedin.com/in/jacksampey/,,Manhattan Athletic Group,2026-12-15,blank_connect_sent,1
 Jack Bernatchez,op,https://www.linkedin.com/in/jack-bernatchez/,Research Director at The Harris Poll,The Harris Poll,2026-12-15,skipped,2
-Gene Garcia,cath,https://www.linkedin.com/in/gene-garcia-5078559/,,,2026-12-15,accepted,2
 Donna Bernier,gov,https://www.linkedin.com/in/donna-bernier-9829a57/,,"KBR, Inc.",2026-12-15,blank_connect_sent,1
 David Elliott - CISSP,gov,https://www.linkedin.com/in/david-elliott-cissp-0568814/,,"Integral Federal, Inc.",2026-12-15,blank_connect_sent,1
 Daniel Luongo,op,https://www.linkedin.com/in/danielluongo/,Polling Director,NRCC,2026-12-15,accepted,3
 Dani Irving,cath,https://www.linkedin.com/in/danielleirving/,Development Director,Catholic Campus Ministry at North Carolina State University,2026-12-15,accepted,4
-Dane Dungee,gov,https://www.linkedin.com/in/danedungee,,,2026-12-15,accepted,2
-Craig Wilson,gov,https://www.linkedin.com/in/craig-wilson-004319a3,,,2026-12-15,accepted,2
 Constantine Youssis,pps,https://www.linkedin.com/in/constantine-youssis-68a39382/,CEO/Co-Founder,Six Markets (Six Clearing),2026-12-15,accepted,3
 Christopher Hagewood,gov,https://www.linkedin.com/in/chrishagewood/,,,2026-12-15,skipped,1
 Chris Spilka,cath,https://www.linkedin.com/in/chris-spilka-9864b2339/,Director of Catholic Campus Ministry,Virginia Commonwealth University,2026-12-15,skipped,2
